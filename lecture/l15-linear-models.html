@@ -32,7 +32,7 @@ class: ur-title, center, middle, title-slide
 ### U of Rochester
 ]
 .date[
-### 2021-10-28 (updated: 2024-10-29 by TL)
+### 2021-10-28 (updated: 2026-11-30 by TL)
 ]
 
 ---
@@ -61,10 +61,10 @@ and the [auction dataset](l15/data/paris-paintings.csv)
 - For now we will focus on **linear** models (but remember there are *many* *many* other types of models too!)
 
 .pull-left[
-&lt;img src="l15-linear-models_files/figure-html/unnamed-chunk-2-1.png" width="100%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l15-linear-models_files/figure-html/unnamed-chunk-2-1.png" alt="" width="100%" style="display: block; margin: auto;" /&gt;
 ]
 .pull-right[
-&lt;img src="l15-linear-models_files/figure-html/unnamed-chunk-3-1.png" width="100%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l15-linear-models_files/figure-html/unnamed-chunk-3-1.png" alt="" width="100%" style="display: block; margin: auto;" /&gt;
 ]
 
 ---
@@ -97,7 +97,7 @@ pp = read_csv("l15/data/paris-paintings.csv", na = c("n/a", "", "NA"))
 
 ## Auctions back in the day
 
-&lt;img src="l15/img/old-auction.png" width="65%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l15/img/old-auction.png" alt="" width="65%" style="display: block; margin: auto;" /&gt;
 
 .footnote[
 .small[
@@ -109,7 +109,7 @@ Pierre-Antoine de Machy, Public Sale at the Hôtel Bullion, Musée Carnavalet, P
 
 ## Paris auction market
 
-&lt;img src="l15/img/auction-trend-paris.png" width="60%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l15/img/auction-trend-paris.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
 
 .footnote[
 .small[
@@ -121,14 +121,14 @@ Plot credit: Sandra van Ginhoven
 
 ## Départ pour la chasse
 
-&lt;img src="l15/img/depart-pour-la-chasse.png" width="65%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l15/img/depart-pour-la-chasse.png" alt="" width="65%" style="display: block; margin: auto;" /&gt;
 
 ---
 
 ## Auction catalog text
 
 .pull-left[
-&lt;img src="l15/img/auction-catalogue.png" width="60%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l15/img/auction-catalogue.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
 ]
 .pull-right[
 .small[
@@ -138,7 +138,7 @@ Two paintings very rich in composition, of a beautiful execution, and whose meri
 
 ---
 
-&lt;img src="l15/img/painting1.png" width="80%" style="display: block; margin: auto;" /&gt;&lt;img src="l15/img/painting2.png" width="80%" style="display: block; margin: auto;" /&gt;&lt;img src="l15/img/painting3.png" width="80%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l15/img/painting1.png" alt="" width="80%" style="display: block; margin: auto;" /&gt;&lt;img src="l15/img/painting2.png" alt="" width="80%" style="display: block; margin: auto;" /&gt;&lt;img src="l15/img/painting3.png" alt="" width="80%" style="display: block; margin: auto;" /&gt;
 
 ---
 class: code40
@@ -228,7 +228,7 @@ ggplot(data = pp, aes(x = Height_in)) +
   labs(x = "Height, in inches", y = NULL)
 ```
 
-&lt;img src="l15-linear-models_files/figure-html/height-dist-1.png" width="60%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l15-linear-models_files/figure-html/height-dist-1.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
 ]
 
 ---
@@ -243,7 +243,7 @@ ggplot(data = pp, aes(x = Width_in)) +
   labs(x = "Width, in inches", y = NULL)
 ```
 
-&lt;img src="l15-linear-models_files/figure-html/width-dist-1.png" width="60%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l15-linear-models_files/figure-html/width-dist-1.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
 ]
 
 
@@ -253,7 +253,7 @@ ggplot(data = pp, aes(x = Width_in)) +
 
 .panelset[
 .panel[.panel-name[Plot]
-&lt;img src="l15-linear-models_files/figure-html/unnamed-chunk-13-1.png" width="60%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l15-linear-models_files/figure-html/unnamed-chunk-13-1.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
 ]
 .panel[.panel-name[Code]
 
@@ -278,7 +278,7 @@ ggplot(data = pp, aes(x = Width_in, y = Height_in)) +
 
 .panelset[
 .panel[.panel-name[Plot]
-&lt;img src="l15-linear-models_files/figure-html/unnamed-chunk-14-1.png" width="60%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l15-linear-models_files/figure-html/unnamed-chunk-14-1.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
 ]
 .panel[.panel-name[Code]
 
@@ -304,7 +304,7 @@ ggplot(data = pp, aes(x = Width_in, y = Height_in)) +
 
 .panelset[
 .panel[.panel-name[Plot]
-&lt;img src="l15-linear-models_files/figure-html/unnamed-chunk-15-1.png" width="60%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l15-linear-models_files/figure-html/unnamed-chunk-15-1.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
 ]
 .panel[.panel-name[Code]
 
@@ -330,7 +330,7 @@ ggplot(data = pp, aes(x = Width_in, y = Height_in)) +
 
 .panelset[
 .panel[.panel-name[Plot]
-&lt;img src="l15-linear-models_files/figure-html/unnamed-chunk-16-1.png" width="60%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l15-linear-models_files/figure-html/unnamed-chunk-16-1.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
 ]
 .panel[.panel-name[Code]
 
@@ -356,7 +356,7 @@ ggplot(data = pp, aes(x = Width_in, y = Height_in)) +
 
 .panelset[
 .panel[.panel-name[Plot]
-&lt;img src="l15-linear-models_files/figure-html/unnamed-chunk-17-1.png" width="60%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l15-linear-models_files/figure-html/unnamed-chunk-17-1.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
 ]
 .panel[.panel-name[Code]
 
@@ -400,7 +400,7 @@ ggplot(data = pp, aes(x = Width_in, y = Height_in)) +
 
 .panelset[
 .panel[.panel-name[Plot]
-&lt;img src="l15-linear-models_files/figure-html/unnamed-chunk-18-1.png" width="60%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l15-linear-models_files/figure-html/unnamed-chunk-18-1.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
 ]
 .panel[.panel-name[Code]
 .code60[
@@ -438,7 +438,7 @@ ggplot(data = ht_wt_fit_aug) +
 The plot below displays the relationship between height and width of paintings. The only difference from the previous plots is that it uses a smaller alpha value, making the points somewhat transparent. What feature is apparent in this plot that was not (as) apparent in the previous plots? What might be the reason for this feature?
 ]
 
-&lt;img src="l15-linear-models_files/figure-html/height-width-plot-alpha-1.png" width="60%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l15-linear-models_files/figure-html/height-width-plot-alpha-1.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
 
 ---
 
@@ -468,7 +468,7 @@ How, if at all, does the relationship between width and height of paintings vary
 ]
 ]
 .pull-right-wide[
-&lt;img src="l15-linear-models_files/figure-html/unnamed-chunk-19-1.png" width="80%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l15-linear-models_files/figure-html/unnamed-chunk-19-1.png" alt="" width="80%" style="display: block; margin: auto;" /&gt;
 ]
 ]
 .panel[.panel-name[Code]
@@ -495,7 +495,7 @@ ggplot(data = pp, aes(x = Width_in, y = Height_in, color = factor(landsALL))) +
 
 .panelset[
 .panel[.panel-name[Plot]
-&lt;img src="l15-linear-models_files/figure-html/unnamed-chunk-20-1.png" width="65%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l15-linear-models_files/figure-html/unnamed-chunk-20-1.png" alt="" width="65%" style="display: block; margin: auto;" /&gt;
 ]
 .panel[.panel-name[Code]
 
@@ -558,12 +558,12 @@ class: middle
 \text{height}}_{i} = \beta_0 + \beta_1 \times 
 \text{width}_{i}$$`
 
-&lt;img src="l15-linear-models_files/figure-html/unnamed-chunk-22-1.png" width="60%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l15-linear-models_files/figure-html/unnamed-chunk-22-1.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
 
 
 ---
 
-&lt;img src="l15/img/tidymodels.png" width="98%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l15/img/tidymodels.png" alt="" width="98%" style="display: block; margin: auto;" /&gt;
 
 ---
 
@@ -715,7 +715,7 @@ More of this coming
 
 Remember this when interpreting model coefficients
 
-&lt;img src="l15/img/cell_phones.png" width="90%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l15/img/cell_phones.png" alt="" width="90%" style="display: block; margin: auto;" /&gt;
 
 .footnote[
 Source: XKCD, [Cell phones](https://xkcd.com/925/)
@@ -746,7 +746,7 @@ class: middle
 
 ## Visualizing residuals
 
-&lt;img src="l15-linear-models_files/figure-html/vis-res-1-1.png" width="70%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l15-linear-models_files/figure-html/vis-res-1-1.png" alt="" width="70%" style="display: block; margin: auto;" /&gt;
 
 ---
 
@@ -891,66 +891,66 @@ linear_reg() %&gt;%
 &lt;tbody&gt;
   &lt;tr&gt;
    &lt;td style="text-align:left;"&gt; A &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
   &lt;/tr&gt;
   &lt;tr&gt;
    &lt;td style="text-align:left;"&gt; D/FL &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(122, 209, 81, 255) !important;"&gt; 1 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(122, 209, 81, 1) !important;"&gt; 1 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
   &lt;/tr&gt;
   &lt;tr&gt;
    &lt;td style="text-align:left;"&gt; F &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(122, 209, 81, 255) !important;"&gt; 1 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(122, 209, 81, 1) !important;"&gt; 1 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
   &lt;/tr&gt;
   &lt;tr&gt;
    &lt;td style="text-align:left;"&gt; G &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(122, 209, 81, 255) !important;"&gt; 1 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(122, 209, 81, 1) !important;"&gt; 1 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
   &lt;/tr&gt;
   &lt;tr&gt;
    &lt;td style="text-align:left;"&gt; I &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(122, 209, 81, 255) !important;"&gt; 1 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(122, 209, 81, 1) !important;"&gt; 1 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
   &lt;/tr&gt;
   &lt;tr&gt;
    &lt;td style="text-align:left;"&gt; S &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(122, 209, 81, 255) !important;"&gt; 1 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(122, 209, 81, 1) !important;"&gt; 1 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
   &lt;/tr&gt;
   &lt;tr&gt;
    &lt;td style="text-align:left;"&gt; X &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 255) !important;"&gt; 0 &lt;/td&gt;
-   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(122, 209, 81, 255) !important;"&gt; 1 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(68, 1, 84, 1) !important;"&gt; 0 &lt;/td&gt;
+   &lt;td style="text-align:center;width: 10em; color: white !important;background-color: rgba(122, 209, 81, 1) !important;"&gt; 1 &lt;/td&gt;
   &lt;/tr&gt;
 &lt;/tbody&gt;
 &lt;/table&gt;
@@ -1052,10 +1052,10 @@ Data science in a box [u4-d01](https://rstudio-education.github.io/datascience-b
 <style data-target="print-only">@media screen {.remark-slide-container{display:block;}.remark-slide-scaler{box-shadow:none;}}</style>
 <script src="https://remarkjs.com/downloads/remark-latest.min.js"></script>
 <script>var slideshow = remark.create({
-"highlightStyle": "github",
-"highlightLines": true,
-"countIncrementalSlides": false,
-"ratio": "3:2"
+  "highlightStyle": "github",
+  "highlightLines": true,
+  "countIncrementalSlides": false,
+  "ratio": "3:2"
 });
 if (window.HTMLWidgets) slideshow.on('afterShowSlide', function (slide) {
   window.dispatchEvent(new Event('resize'));
