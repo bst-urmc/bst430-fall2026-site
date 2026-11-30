@@ -26,13 +26,13 @@ In this assignment we explore the [2016 General Social Survey](https://gss.norc.
 Go to the course GitHub organization and locate your homework repo, clone it in RStudio and open the R Markdown document.
 Knit the document to make sure it compiles without errors.
 
-## Warm up
+<!-- ## Warm up -->
 
-Before we introduce the data, let's warm up with some simple exercises.
-Update the YAML of your R Markdown file with your information, knit, commit, and push your changes.
-Make sure to commit with a meaningful commit message.
-Then, go to your repo on GitHub and confirm that your changes are visible in your Rmd **and** md files.
-If anything is missing, commit and push again.
+<!-- Before we introduce the data, let's warm up with some simple exercises. -->
+<!-- Update the YAML of your R Markdown file with your information, knit, commit, and push your changes. -->
+<!-- Make sure to commit with a meaningful commit message. -->
+<!-- Then, go to your repo on GitHub and confirm that your changes are visible in your Rmd **and** md files. -->
+<!-- If anything is missing, commit and push again. -->
 
 ## Packages
 
@@ -51,7 +51,7 @@ gss16 = read.table("data/gss16.txt", header=TRUE)
 
 The data can be found in the **dsbox** package, and it's called `gss16`.
 If you have the dsbox library, you can find out more about the dataset by inspecting its documentation, which you can access by running `?gss16` in the Console or using the Help menu in RStudio to search for `gss16`.
-Anyone/everyone can also find this information on the web [here](https://rstudio-education.github.io/dsbox/reference/gss16.html).
+Anyone/everyone can also find this information on the web [here](https://tidyverse.github.io/dsbox/reference/gss16.html).
 
 # Exercises
 
@@ -99,11 +99,13 @@ gss16_rec = recipe(___ ~ ___, data = ___) %>%
   step_dummy(all_nominal(), -all_outcomes())
 ```
 
-6.  Specify a logistic regression model using `"glm"` as the engine. Name this specification `gss16_spec`. Sample code is provided below. (You don't need to change anything, but you need this piece below.)
+6.  Specify a logistic regression model using `"glm"` as the engine. Name this specification `gss16_spec`. Sample code is provided below. 
+<!-- (You don't need to change anything, but you need this piece below.) -->
+Sample code is provided below.
 
 ```{r eval=FALSE}
 gss16_spec = logistic_reg() %>%
-  set_engine("glm")
+  set_engine(____)
 ```
 
 7.  Build a workflow that uses the recipe you defined (`gss16_rec`) and the model you specified (`gss16_spec`). Name this workflow `gss16_wflow_1`. Sample code is provided below.
