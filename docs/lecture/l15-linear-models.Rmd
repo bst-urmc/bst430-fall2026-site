@@ -228,7 +228,8 @@ ggplot(data = pp, aes(x = Width_in)) +
 ```{r height-width-plot, fig.show="hide", warning=FALSE}
 ggplot(data = pp, aes(x = Width_in, y = Height_in)) +
   geom_point() +
-  geom_smooth(method = "lm") +
+  geom_smooth(method = "lm", 
+              se = TRUE) +
   labs(
     title = "Height vs. width of paintings",
     subtitle = "Paris auctions, 1764 - 1780",

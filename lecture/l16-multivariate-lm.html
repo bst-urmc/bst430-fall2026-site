@@ -30,7 +30,7 @@ class: ur-title, center, middle, title-slide
 ### U of Rochester
 ]
 .date[
-### 2021-11-07 (updated: 2024-11-04 by TL)
+### 2021-11-07 (updated: 2026-12-02 by TL)
 ]
 
 ---
@@ -65,54 +65,8 @@ class: code70
 ``` r
 library(tidyverse)
 library(tidymodels)
-```
-
-```
-## Warning: package 'tidymodels' was built under R version 4.4.1
-```
-
-```
-## Warning: package 'dials' was built under R version 4.4.1
-```
-
-```
-## Warning: package 'infer' was built under R version 4.4.1
-```
-
-```
-## Warning: package 'modeldata' was built under R version 4.4.1
-```
-
-```
-## Warning: package 'parsnip' was built under R version 4.4.1
-```
-
-```
-## Warning: package 'recipes' was built under R version 4.4.1
-```
-
-```
-## Warning: package 'rsample' was built under R version 4.4.1
-```
-
-```
-## Warning: package 'tune' was built under R version 4.4.1
-```
-
-```
-## Warning: package 'workflows' was built under R version 4.4.1
-```
-
-```
-## Warning: package 'workflowsets' was built under R version 4.4.1
-```
-
-```
-## Warning: package 'yardstick' was built under R version 4.4.1
-```
-
-``` r
 library(broom)
+library(broom.helpers)
 data("mtcars")
 glimpse(mtcars)
 ```
@@ -179,7 +133,7 @@ GGally::ggpairs(mtcars)
 
 ]
 .panel[.panel-name[Plot]
-&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-4-1.png" width="70%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-4-1.png" alt="" width="70%" style="display: block; margin: auto;" /&gt;
 
 ]
 ]
@@ -198,7 +152,7 @@ GGally::ggpairs(mtcars)
 
 ]
 .panel[.panel-name[Plot]
-&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-5-1.png" width="70%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-5-1.png" alt="" width="70%" style="display: block; margin: auto;" /&gt;
 
 ]
 ]
@@ -223,7 +177,7 @@ ggplot(mtcars, aes(x = wt, mpg)) +
   scale_x_continuous(transform = "log") + xlab("Weight") + ylab("Miles Per Gallon")
 ```
 
-&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-6-1.png" width="60%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-6-1.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
     
 - It seems that log-weight is negatively associated with mpg.
 - It seems that the data approximately fall on a line.
@@ -336,12 +290,12 @@ For a predictive goal, probably should use some method that does shrinkage and b
 ---
 
 - Interpolation
-    &lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-11-1.png" width="60%" style="display: block; margin: auto;" /&gt;
+    &lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-11-1.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
 
 ---
 
 - Extrapolation
-    &lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-12-1.png" width="60%" style="display: block; margin: auto;" /&gt;
+    &lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-12-1.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
 
 ---
 
@@ -421,7 +375,7 @@ For a predictive goal, probably should use some method that does shrinkage and b
 
 ### xkcd 2533
 
-&lt;img src="l16/img/slope_hypothesis_testing_2x.png" width="60%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l16/img/slope_hypothesis_testing_2x.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
 
 Via [xkcd](https://xkcd.com/2533/)
 
@@ -477,10 +431,10 @@ class: code50
 
 .panelset[
 .panel[.panel-name[Fit]
-&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-17-1.png" width="60%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-17-1.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
 ]
 .panel[.panel-name[Residual]
-&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-18-1.png" width="60%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-18-1.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
 ]
 ]
 
@@ -490,8 +444,8 @@ class: code50
 
 - ✅ Means are straight lines
 - ✅ Residuals seem to be centered at 0 for all `\(x\)`
-- ✅ Variance looks equal for all `\(x\)`
-- ✅ Everything looks perfect (too perfect...🤔)
+- ✔️ Variance looks equal for all `\(x\)`
+- ☑️ Everything looks perfect (too perfect...🤔)
 
 ---
 
@@ -522,10 +476,18 @@ class: code50
 
 .panelset[
 .panel[.panel-name[Fit]
-&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-20-1.png" width="60%" style="display: block; margin: auto;" /&gt;
+
+```
+## Warning: `qplot()` was deprecated in ggplot2 3.4.0.
+## This warning is displayed once per session.
+## Call `lifecycle::last_lifecycle_warnings()` to see where this
+## warning was generated.
+```
+
+&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-20-1.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
 ]
 .panel[.panel-name[Residual]
-&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-21-1.png" width="60%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-21-1.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
 ]
 ]
 
@@ -534,7 +496,7 @@ class: code50
 ### Check
 
 - ❌ Curved (but always increasing) relationship between `\(x\)` and `\(y\)`.
-- ✅ Variance looks equal for all `\(x\)`
+- ☑️ Variance looks equal for all `\(x\)`
 - ❌ Residual plot has a parabolic shape.
 - **Solution**: These indicate a `\(\log\)` transformation of `\(x\)` could help.
     
@@ -562,10 +524,10 @@ class: code50
 
 .panelset[
 .panel[.panel-name[Fit]
-&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-24-1.png" width="60%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-24-1.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
 ]
 .panel[.panel-name[Residual]
-&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-25-1.png" width="60%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-25-1.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
 ]
 ]
 
@@ -601,10 +563,10 @@ class: code50
 
 .panelset[
 .panel[.panel-name[Fit]
-&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-28-1.png" width="60%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-28-1.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
 ]
 .panel[.panel-name[Residual]
-&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-29-1.png" width="60%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-29-1.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
 ]
 ]
 
@@ -641,10 +603,10 @@ y = 15 * x + rexp(200, 0.2)
 
 .panelset[
 .panel[.panel-name[Fit]
-&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-32-1.png" width="60%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-32-1.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
 ]
 .panel[.panel-name[Residual]
-&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-33-1.png" width="60%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-33-1.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
 ]
 ]
 
@@ -653,7 +615,7 @@ y = 15 * x + rexp(200, 0.2)
 ### Verify
 
 - ✅ Straight line relationship between `\(x\)` and `\(y\)`.
-- ✅ Variances about equal for all `\(x\)`
+- ✔️ Variances about equal for all `\(x\)`
 - ❌ Skew for all `\(x\)`
 - ❌ Residual plots show skew.
 - **Solution**: Do nothing, but report skew, or use a bootstrap or robust standard errors
@@ -675,10 +637,10 @@ y = 15 * x + rexp(200, 0.2)
 
 .panelset[
 .panel[.panel-name[Fit]
-&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-35-1.png" width="60%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-35-1.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
 ]
 .panel[.panel-name[Residuals]
-&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-36-1.png" width="60%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-36-1.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
 ]
 ]
 
@@ -695,12 +657,12 @@ y = 15 * x + rexp(200, 0.2)
     ```
     
     ```
-    ##          term  estimate std.error statistic     p.value
-    ## 1 (Intercept) -2.861944 2.8353903 -1.009365 0.315285178
-    ## 2           x  1.368002 0.5167311  2.647416 0.009452483
-    ##     conf.low conf.high df outcome
-    ## 1 -8.4886842  2.764795 98       y
-    ## 2  0.3425659  2.393438 98       y
+    ## # A tibble: 2 × 9
+    ##   term    estimate std.error statistic p.value conf.low conf.high
+    ##   &lt;chr&gt;      &lt;dbl&gt;     &lt;dbl&gt;     &lt;dbl&gt;   &lt;dbl&gt;    &lt;dbl&gt;     &lt;dbl&gt;
+    ## 1 (Inter…    -2.86     2.84      -1.01 0.315     -8.49       2.76
+    ## 2 x           1.37     0.517      2.65 0.00945    0.343      2.39
+    ## # ℹ 2 more variables: df &lt;dbl&gt;, outcome &lt;chr&gt;
     ```
   
 
@@ -765,7 +727,7 @@ complicated_model = lm(mpg ~ (log(wt) + log(disp))*cyl, mtcars)
 GGally::ggcoef_compare(list(only_wt = only_wt, only_disp = only_disp, only_cyl = only_cyl, complicated=complicated_model))
 ```
 
-&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-39-1.png" width="80%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-39-1.png" alt="" width="80%" style="display: block; margin: auto;" /&gt;
 
 .question[Why is `log(disp):cyl6` and `log(disp):cyl8` positive?]
 
@@ -797,7 +759,7 @@ ggplot(mtcars, aes(x = cyl, y = mpg)) +
 ```
 ]
 .panel[.panel-name[Plot]
-&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-40-1.png" width="70%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-40-1.png" alt="" width="70%" style="display: block; margin: auto;" /&gt;
 ]
 ]
 ---
@@ -812,7 +774,7 @@ ggplot(mtcars, aes(x = log(disp), y = mpg)) +
   geom_point(data =newdf, aes(group = 1), color = 'red')
 ```
 
-&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-41-1.png" width="60%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-41-1.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
 
 
 ---
@@ -878,7 +840,7 @@ class: middle
       ylab("Life Expectancy")
     ```
     
-    &lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-43-1.png" width="60%" style="display: block; margin: auto;" /&gt;
+    &lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-43-1.png" alt="" width="60%" style="display: block; margin: auto;" /&gt;
 
 
 ---
@@ -893,7 +855,7 @@ usdf = gapminder %&gt;% filter(country == "United States")
 ```
 
 
-&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-45-1.png" width="50%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-45-1.png" alt="" width="50%" style="display: block; margin: auto;" /&gt;
 
 
 
@@ -922,7 +884,7 @@ usdf = gapminder %&gt;% filter(country == "United States")
 
 ###  Many linear models to the rescue!
 
-Also known as `group_by` with list columns.  This is a common, and very useful pattern for me, but it might be because I am a degenerate bioinformatician and am always dealing with multiplicity.
+Also known as `group_by` with list columns.  This is a common, and very useful pattern for Andrew McDavid, but it might be because he describes himself as "a degenerate bioinformatician and am always dealing with multiplicity".
 
 The concept is:
 
@@ -1069,7 +1031,7 @@ many_fits = gapminder %&gt;%
 ```
 ## Error in `summarize()`:
 ## ℹ In argument: `fit = fit_not_list(across())`.
-## ℹ In group 1: `country = "Afghanistan"` and `continent = Asia`.
+## ℹ In group 1: `country = "Afghanistan"`, `continent = Asia`.
 ## Caused by error:
 ## ! `fit` must be a vector, not a &lt;_lm/model_fit&gt; object.
 ```
@@ -1273,7 +1235,7 @@ ggplot(aes(y = country, x = estimate, xmin = estimate - std.error, xmax = estima
 ```
 ]
 .panel[.panel-name[Plot]
-&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-58-1.png" width="70%" style="display: block; margin: auto;" /&gt;
+&lt;img src="l16-multivariate-lm_files/figure-html/unnamed-chunk-58-1.png" alt="" width="70%" style="display: block; margin: auto;" /&gt;
 
 ]]
 
@@ -1291,10 +1253,10 @@ Adapted from David Gerard's [Stat 512](https://data-science-master.github.io/lec
 <style data-target="print-only">@media screen {.remark-slide-container{display:block;}.remark-slide-scaler{box-shadow:none;}}</style>
 <script src="https://remarkjs.com/downloads/remark-latest.min.js"></script>
 <script>var slideshow = remark.create({
-"highlightStyle": "github",
-"highlightLines": true,
-"countIncrementalSlides": false,
-"ratio": "3:2"
+  "highlightStyle": "github",
+  "highlightLines": true,
+  "countIncrementalSlides": false,
+  "ratio": "3:2"
 });
 if (window.HTMLWidgets) slideshow.on('afterShowSlide', function (slide) {
   window.dispatchEvent(new Event('resize'));

@@ -46,10 +46,11 @@ class: code70
 
 - For this lesson, we will use the (infamous) `mtcars` dataset that comes
   with R by default.
-```{r, message=FALSE}
+```{r, message=FALSE, warning=FALSE}
 library(tidyverse)
 library(tidymodels)
 library(broom)
+library(broom.helpers)
 data("mtcars")
 glimpse(mtcars)
 ```
@@ -398,10 +399,10 @@ qplot(fit_vec, res_vec, xlab = "Fitted Values", ylab = "Residuals", main = "Resi
 
 ### Verify
 
-- `r emo::ji('check')` Means are straight lines
-- `r emo::ji('check')` Residuals seem to be centered at 0 for all $x$
-- `r emo::ji('check')` Variance looks equal for all $x$
-- `r emo::ji('check')` Everything looks perfect (too perfect...`r emo::ji("thinking")`)
+- `r emoji::emoji('check')` Means are straight lines
+- `r emoji::emoji('check')` Residuals seem to be centered at 0 for all $x$
+- `r emoji::emoji('check')` Variance looks equal for all $x$
+- `r emoji::emoji('check')` Everything looks perfect (too perfect...`r emoji::emoji("thinking")`)
 
 ---
 
@@ -438,9 +439,9 @@ qplot(fit_vec, res_vec, xlab = "Fitted Values", ylab = "Residuals", main = "Resi
 
 ### Check
 
-- `r emo::ji("x")` Curved (but always increasing) relationship between $x$ and $y$.
-- `r emo::ji("check")` Variance looks equal for all $x$
-- `r emo::ji("x")` Residual plot has a parabolic shape.
+- `r emoji::emoji("x")` Curved (but always increasing) relationship between $x$ and $y$.
+- `r emoji::emoji("check")` Variance looks equal for all $x$
+- `r emoji::emoji("x")` Residual plot has a parabolic shape.
 - **Solution**: These indicate a $\log$ transformation of $x$ could help.
     ```{r}
     df_fake %>%
@@ -484,10 +485,10 @@ qplot(fit_vec, res_vec, xlab = "Fitted Values", ylab = "Residuals", main = "Resi
 
 ### Verify
 
-- `r emo::ji("x")` Curved relationship between $x$ and $y$
-- `r emo::ji("x")` Sometimes the relationship is increasing, sometimes it is decreasing.
-- `r emo::ji("check")`  Variance looks equal for all $x$
-- `r emo::ji("x")` Residual plot has a parabolic form.
+- `r emoji::emoji("x")` Curved relationship between $x$ and $y$
+- `r emoji::emoji("x")` Sometimes the relationship is increasing, sometimes it is decreasing.
+- `r emoji::emoji("check")`  Variance looks equal for all $x$
+- `r emoji::emoji("x")` Residual plot has a parabolic form.
 - **Solution**: Include a squared term in the model (or use a gam or spline)
     ```{r}
     lmout = lm(y ~ I(x^2), data = df_fake)
@@ -527,10 +528,10 @@ qplot(fit_vec, res_vec, xlab = "Fitted Values", ylab = "Residuals", main = "Resi
 
 ### Verify
 
-- `r emo::ji("x")` Curved relationship between $x$ and $y$
-- `r emo::ji("x")` Variance looks like it increases as $y$ increases
-- `r emo::ji("x")` Residual plot has a parabolic form.
-- `r emo::ji("x")` Residual plot variance looks larger to the right and smaller to the left.
+- `r emoji::emoji("x")` Curved relationship between $x$ and $y$
+- `r emoji::emoji("x")` Variance looks like it increases as $y$ increases
+- `r emoji::emoji("x")` Residual plot has a parabolic form.
+- `r emoji::emoji("x")` Residual plot variance looks larger to the right and smaller to the left.
 - **Solution**: Take a log-transformation of $y$.
     ```{r}
     df_fake %>%
@@ -572,10 +573,10 @@ qplot(fit_vec, res_vec, xlab = "Fitted Values", ylab = "Residuals", main = "Resi
 
 ### Verify
 
-- `r emo::ji("check")` Straight line relationship between $x$ and $y$.
-- `r emo::ji("check")` Variances about equal for all $x$
-- `r emo::ji("x")` Skew for all $x$
-- `r emo::ji("x")` Residual plots show skew.
+- `r emoji::emoji("check")` Straight line relationship between $x$ and $y$.
+- `r emoji::emoji("check")` Variances about equal for all $x$
+- `r emoji::emoji("x")` Skew for all $x$
+- `r emoji::emoji("x")` Residual plots show skew.
 - **Solution**: Do nothing, but report skew, or use a bootstrap or robust standard errors
 
 ---
@@ -611,8 +612,8 @@ qplot(fit_vec, res_vec, xlab = "Fitted Values", ylab = "Residuals", main = "Resi
 ---
 
 ### Verify
-- `r emo::ji("check")` Linear relationship between $x$ and $y$.
-- `r emo::ji("x")` Variance is different for different values of $x$.
+- `r emoji::emoji("check")` Linear relationship between $x$ and $y$.
+- `r emoji::emoji("x")` Variance is different for different values of $x$.
 - **Solution**: The modern solution is bootstrap or use sandwich estimates of the standard errors
     ```{r}
     rob_fit = estimatr::lm_robust(y ~ x, data = df_fake)
@@ -812,7 +813,7 @@ tidy_uslm
 
 ###  Many linear models to the rescue!
 
-Also known as `group_by` with list columns.  This is a common, and very useful pattern for me, but it might be because I am a degenerate bioinformatician and am always dealing with multiplicity.
+Also known as `group_by` with list columns.  This is a common, and very useful pattern for Andrew McDavid, but it might be because he describes himself as "a degenerate bioinformatician and am always dealing with multiplicity".
 
 The concept is:
 
