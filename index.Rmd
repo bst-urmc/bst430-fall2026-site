@@ -77,8 +77,6 @@ Due 5pm, Oct 14.
 1. [Text analysis](lecture/l10-text-ii.html)
     *  [Lab 5](hw_lab_instruction/lab05-simulation-power/lab05-simulation-power.html).  [Invitation here](https://classroom50.org/bst-urmc/bst430-f26/assignments/lab05/accept). Due 5pm, Dec 2.
 <!--     * Lab 5 [solutions](hw_lab_instruction/lab05-simulation-power/lab05.html) -->
-<!--     *  [Lab 5](hw_lab_instruction/lab05-sadplots/lab05-sadplots.html).  Pair up; you might want to take turns Pull-Committing because changing figures can cause extra GIT problems. [Invitation here](https://classroom.github.com/a/GrR3CQ2R). Due 5pm, Oct 18. -->
-<!--     * Lab 5 [solutions](hw_lab_instruction/lab05-sadplots/lab05.html) -->
 1. [Matrices, indexing, linear algebra](lecture/l11-linear-algebra-indexing.html)
     *  HW 4 will be assigned Nov 30. Due 5pm EDT, Dec 14.
 1. [Functions ii and iteration](lecture/l13-functions-ii.html)
@@ -94,6 +92,10 @@ Due 5pm, Oct 14.
 <!--     * Lab 6 [solutions](hw_lab_instruction/lab06-covid-times/lab06.html) -->
 <!-- <!-- 19.   [Multivariate linear models and Prediction](lecture/l16-crossv-lm.html) [video link](https://rochester.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=c0310bc9-e6f7-40b6-9f22-af4e012d961e) -->
     *  Work on Lab 5
+    *  [Lab 6](hw_lab_instruction/lab05-sadplots/lab05-sadplots.html).
+    We are doing this as a lecture instead of a lab!
+    <!-- Pair up; you might want to take turns Pull-Committing because changing figures can cause extra GIT problems. [Invitation here](https://classroom.github.com/a/GrR3CQ2R). Due 5pm, Oct 18. -->
+    * Lab 6 [solutions](hw_lab_instruction/lab05-sadplots/lab05.html)
 1.  [Prediction and logistic regression](lecture/l17-prediction-logistic.html)
 <!-- 21.  [Ensemble models](lecture/l20-trees-and-forests.html) extra stuff from -->
 <!-- [Matt Corsetti Thesis](lecture/l20/Corsetti_Thesis_Oral_Presentation.pdf) -->
