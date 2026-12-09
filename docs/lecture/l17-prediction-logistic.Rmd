@@ -995,7 +995,7 @@ overpredict %>% roc_auc(
 
 # Final announcements
 
-*  Final exam posted tomorrow (around noon) and due by 5pm 11/7, Thursday
+*  Final exam posted Tuesday (around noon) and due 12/16, Wednesday.
 *  You will have access to the lectures as long as github exists and provides hosting for websites.  
 *  You will have access to your completed homework assignments on github as long as you have access to your github account.
 *  I would rather that you not electronically redistribute the entirety of a graded assignment with another student<sup>1</sup> 
