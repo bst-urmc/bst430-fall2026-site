@@ -1,0 +1,98 @@
+---
+title: "Final Exam - Boston Housing"
+output: 
+  tufte::tufte_html:
+    css: ../hw.css
+    tufte_variant: "envisioned"
+    highlight: pygments
+    link-citations: yes
+---
+
+```{r include = FALSE}
+knitr::opts_chunk$set(
+  eval = FALSE,
+  warning = FALSE,
+  out.width = "80%",
+  fig.asp = 0.618,
+  fig.width = 10,
+  dpi = 300
+)
+```
+
+In this assignment we explore some more of the 1970's Boston Housing data from the ensemble models lecture. 
+
+Work independently and ask only the instructor if you have questions. You can use all static resources (lectures, classwork, the internet) to complete the assignment except getting help from another person. You are not allowed to use generative AI to create your solution. There is a fine line here, you can look things up, but you should use those resources to do the work yourself.
+
+# Getting started
+
+Go to the course GitHub organization and locate your final exam repo, clone it in RStudio and open the R Markdown document.
+Knit the document to make sure it compiles without errors.
+
+<!-- ## Warm up -->
+
+<!-- Before we introduce the data, let's warm up with some simple exercises. -->
+<!-- Update the YAML of your R Markdown file with your information, knit, commit, and push your changes. -->
+<!-- Make sure to commit with a meaningful commit message. -->
+<!-- Then, go to your repo on GitHub and confirm that your changes are visible in your Rmd **and** md files. -->
+<!-- If anything is missing, commit and push again. -->
+
+## Packages
+
+We'll use the **tidyverse** package for much of the data wrangling and visualization.
+You can load them by running the following in your Console:
+
+```{r load-packages, message = FALSE, eval = FALSE}
+library(tidyverse)
+```
+
+## Data
+
+The data can be found in the `data` folder of the assignment repo, and it's called `boston_housing.csv`.
+
+### Context
+The Boston house-price data of Harrison, D. and Rubinfeld, D.L. 'Hedonic prices and the demand for clean air', J. Environ. Economics & Management, vol.5, 81-102, 1978.
+
+### Input features in order:
+1) CRIM: per capita crime rate by town
+2) ZN: proportion of residential land zoned for lots over 25,000 sq.ft.
+3) INDUS: proportion of non-retail business acres per town
+4) CHAS: Charles River dummy variable (1 if tract bounds river; 0 otherwise)
+5) NOX: nitric oxides concentration (parts per 10 million) [parts/10M]
+6) RM: average number of rooms per dwelling
+7) AGE: proportion of owner-occupied units built prior to 1940
+8) DIS: weighted distances to five Boston employment centres
+9) RAD: index of accessibility to radial highways
+10) TAX: full-value property-tax rate per \$10,000
+11) PTRATIO: pupil-teacher ratio by town
+12) B: The result of the equation B=1000(Bk - 0.63)^2 where Bk is the proportion of blacks by town
+13) LSTAT: % lower status of the population
+
+### Output variable:
+1) MEDV: Median value of owner-occupied homes in \$1000's 
+
+### Source
+StatLib - Carnegie Mellon University
+
+# Exercises
+
+1. Load the data file from the `csv` file into a data frame in `R`. Report the number of variables and the number of census tracts (rows) using inline code and a complete sentence in your R markdown document.
+
+2.  Create a new variable with two levels; the new `working_class` variable such that it has two levels: `yes` and `no`. A census tract is working class if it has `14%` or higher for the variable `LSTAT`. The `LSTAT` variable is the proportion of men in the census tract classified as laborers or who did not finish high school. Then, check or re-order the levels in the following order: `yes` and `no`. 
+
+3. Remove the variables *LSTAT* and *B* from the data set. We don't want to use racial variables in our analysis. Make a *Table 1* that shows the mean and standard deviation for each continuous variable, and n(%) for each categorical variable. They can be one table or two separate tables.
+
+4.  Does there appear to be a relationship between the `RM` and `MEDV`? Make a plot that shows that relationship with different colors for the two types in the `working_class` variable. (You do not need any lines.) Make sure that the plot is well done and labeled. Describe the relationship in a sentence.
+
+5.  Fit a linear model to predict median values for a census tract using `RM`, `working_class`, and their interaction. Print out the model coefficients and their respective standard errors and p-values. Discuss your findings.
+
+🧶 ✅ ⬆️ Knit, *commit, and push your changes to GitHub with an appropriate commit message. Make sure to commit and push all changed files so that your Git pane is cleared up afterwards and review the md document on GitHub to make sure you're happy with the final state of your work.*
+
+# Rubric 
+
+35 points
+
+*  25 points correct and adequately explained answers (5 x 5 pts)
+*  5 points good coding style as defined in class
+*  5 points commit history (at least 5 commits with good messages)
+
+
